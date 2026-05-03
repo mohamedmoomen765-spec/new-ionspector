@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "type": {"type": "string"},
+    "value": {"type": "string"},
+    "source": {"type": "string"},
+    "confidence": {"type": "string"}
+  },
+  "required": ["type", "value", "source", "confidence"]
+}
